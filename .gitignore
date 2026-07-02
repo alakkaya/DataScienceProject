@@ -1,0 +1,16 @@
+# Veri seti (Kaggle'dan indirilir, repoya eklenmez)
+data/database.sqlite
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
